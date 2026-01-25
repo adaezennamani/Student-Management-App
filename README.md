@@ -10,7 +10,7 @@ Welcome to UniSphere🎓!, UniSphere is built to help Admins manage student reco
 
  ** ✅TECH STACK**
 - FRONTEND - HTML, CSS, JAVASCRIPT
-- NODE.JS, EXPRESS.JS
+- BACKEND - NODE.JS, EXPRESS.JS
 - DATABASE - MONGODB
 - DEPLOYMENT - RENDER
 
