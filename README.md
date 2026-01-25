@@ -9,10 +9,10 @@ Welcome to UniSphere🎓!, UniSphere is built to help Admins manage student reco
 6. ✨ Clean UI Interface.
 
  ** ✅TECH STACK**
-FRONTEND - HTML, CSS, JAVASCRIPT
-BACKEND - NODE.JS, EXPRESS.JS
-DATABASE - MONGODB
-DEPLOYMENT - RENDER
+- FRONTEND - HTML, CSS, JAVASCRIPT
+- NODE.JS, EXPRESS.JS
+- DATABASE - MONGODB
+- DEPLOYMENT - RENDER
 
 **Purpose Of UniSphere**
 1. To Understand Basic CRUD Functionalities
@@ -25,4 +25,4 @@ DEPLOYMENT - RENDER
 **Contributions**
 Contributions, suggestions, and improvements are welcome.
 
-**Happy Coding🤩**
+**Happy Coding!🤩**
