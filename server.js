@@ -21,6 +21,8 @@ app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 
 console.log("Attempting MongoDB connection...");
+console.log("MONGODB_URI is:", process.env.MONGODB_URI);
+
 
 mongoose
   .connect(process.env.MONGODB_URI)
@@ -562,3 +564,4 @@ const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
+
